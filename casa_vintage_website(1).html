@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Casa Vintage Restaurant en Mañongo, Naguanagua. Cocina memorable, bebidas recomendadas y atención cálida. Reserva o pide información por WhatsApp.">
+  <title>Casa Vintage Restaurant | Una mesa que se siente como casa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root{--ink:#171714;--cream:#f5f0e7;--gold:#c69a59;--muted:#827b70}
+    html{scroll-behavior:smooth} body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink)}
+    h1,h2,h3,.serif{font-family:'Playfair Display',serif}
+    .grain{background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");pointer-events:none}
+    .hero{background:linear-gradient(90deg,rgba(17,17,15,.82),rgba(17,17,15,.35) 58%,rgba(17,17,15,.12)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=85') center/cover}
+    .photo-card{overflow:hidden}.photo-card img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.photo-card:hover img{transform:scale(1.055)}
+    .gold-line{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .nav-open{display:flex!important}
+    @media(max-width:767px){.hero{background-position:58% center}}
+  </style>
+</head>
+<body>
+  <header class="absolute z-30 top-0 inset-x-0 text-white">
+    <div class="max-w-7xl mx-auto px-5 md:px-8">
+      <div class="h-20 flex items-center justify-between border-b border-white/20">
+        <a href="#inicio" class="flex items-center gap-3" aria-label="Casa Vintage, inicio">
+          <span class="w-10 h-10 rounded-full border border-[#c69a59] flex items-center justify-center text-[#d8b47c] serif text-xl">C</span>
+          <span class="leading-tight"><span class="block tracking-[.22em] text-sm font-semibold">CASA VINTAGE</span><span class="block text-[9px] tracking-[.35em] text-white/65 mt-1">RESTAURANT</span></span>
+        </a>
+        <nav class="hidden md:flex items-center gap-9 text-sm text-white/85">
+          <a class="hover:text-[#e0bd86] transition" href="#experiencia">La experiencia</a>
+          <a class="hover:text-[#e0bd86] transition" href="#favoritos">Favoritos</a>
+          <a class="hover:text-[#e0bd86] transition" href="#opiniones">Opiniones</a>
+          <a class="hover:text-[#e0bd86] transition" href="#ubicacion">Ubicación</a>
+        </nav>
+        <a href="https://wa.me/584123990705?text=Hola%2C%20quisiera%20informaci%C3%B3n%20para%20visitar%20Casa%20Vintage" class="hidden md:inline-flex items-center gap-2 bg-[#c69a59] hover:bg-[#d7ad72] text-[#171714] px-5 py-3 text-xs tracking-widest font-bold transition">CONTÁCTANOS <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+        <button id="menuBtn" class="md:hidden p-2" aria-label="Abrir menú" aria-expanded="false"><i data-lucide="menu"></i></button>
+      </div>
+      <nav id="mobileMenu" class="hidden absolute left-0 right-0 top-20 bg-[#171714] px-6 py-6 flex-col gap-5 text-sm shadow-xl">
+        <a href="#experiencia">La experiencia</a><a href="#favoritos">Favoritos</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a>
+        <a class="text-[#d8b47c]" href="https://wa.me/584123990705">Escríbenos por WhatsApp ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero min-h-[760px] md:min-h-[850px] flex items-center text-white relative">
+      <div class="absolute inset-0 grain opacity-20"></div>
+      <div class="max-w-7xl mx-auto w-full px-5 md:px-8 pt-28 pb-20 relative">
+        <div class="max-w-3xl">
+          <p class="uppercase tracking-[.34em] text-[#e0bd86] text-[10px] md:text-xs mb-7 flex items-center gap-4"><span class="w-10 h-px bg-[#c69a59]"></span> Mañongo · Naguanagua · Valencia</p>
+          <h1 class="text-5xl sm:text-6xl md:text-8xl leading-[1.02] font-medium">Una mesa que<br><em class="text-[#dfbd8a]">se siente como casa.</em></h1>
+          <p class="mt-8 max-w-lg text-white/75 text-base md:text-lg leading-8">Sabores para disfrutar sin prisa, bebidas que sorprenden y una atención cálida que convierte cada visita en un buen recuerdo.</p>
+          <div class="mt-10 flex flex-col sm:flex-row gap-4">
+            <a href="https://wa.me/584123990705?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20Casa%20Vintage" class="inline-flex justify-center items-center gap-3 bg-[#c69a59] hover:bg-[#d7ad72] text-[#171714] px-7 py-4 text-xs tracking-[.16em] font-bold transition-all duration-300">PLANEA TU VISITA <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+            <a href="#experiencia" class="inline-flex justify-center items-center gap-3 border border-white/45 hover:border-[#dfbd8a] hover:text-[#dfbd8a] px-7 py-4 text-xs tracking-[.16em] transition-all duration-300">DESCUBRE CASA VINTAGE <i data-lucide="arrow-down" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+        <div class="absolute bottom-10 right-8 hidden lg:flex items-center gap-4 text-right">
+          <div><div class="text-[#dfbd8a] tracking-[.25em] text-xs">★★★★★</div><div class="text-sm mt-1">4,9/5 · 642 reseñas</div></div><div class="w-px h-12 bg-white/40"></div><div class="text-[10px] tracking-[.2em] text-white/65 uppercase">Una experiencia<br>para compartir</div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-[#171714]/40 to-transparent"></div>
+    </section>
+
+    <section class="bg-[#171714] text-white py-7">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div><p class="serif text-3xl text-[#d8b47c]">4,9/5</p><p class="text-[10px] uppercase tracking-[.2em] text-white/55 mt-2">Valoración de clientes</p></div>
+        <div><p class="serif text-3xl text-[#d8b47c]">642</p><p class="text-[10px] uppercase tracking-[.2em] text-white/55 mt-2">Reseñas publicadas</p></div>
+        <div><p class="serif text-3xl text-[#d8b47c]">$20–50</p><p class="text-[10px] uppercase tracking-[.2em] text-white/55 mt-2">Precio orientativo por persona</p></div>
+        <div><p class="serif text-3xl text-[#d8b47c]">Mañongo</p><p class="text-[10px] uppercase tracking-[.2em] text-white/55 mt-2">Naguanagua · Valencia</p></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="py-24 md:py-32">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-2 gap-14 md:gap-24 items-center">
+        <div class="relative">
+          <div class="photo-card aspect-[4/5]"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85" alt="Ambiente cálido de restaurante con mesas preparadas" loading="lazy"></div>
+          <div class="absolute -bottom-7 -right-4 md:-right-8 bg-[#c69a59] p-6 md:p-8 max-w-[210px]"><p class="serif text-2xl leading-tight">El placer está en compartir.</p><p class="text-[9px] uppercase tracking-[.2em] mt-3">Casa Vintage</p></div>
+        </div>
+        <div class="md:py-8">
+          <p class="text-[#a77b42] uppercase tracking-[.3em] text-[10px] font-bold">Más que salir a comer</p>
+          <h2 class="serif text-4xl md:text-6xl leading-[1.1] mt-5">Ven por el sabor.<br><em class="text-[#a77b42]">Quédate por todo.</em></h2>
+          <div class="gold-line w-24 my-8"></div>
+          <p class="text-[#6f695f] leading-8">Hay lugares donde cada detalle invita a quedarse un rato más. En Casa Vintage queremos que disfrutes una buena comida, descubras algo nuevo en nuestra selección de bebidas y compartas momentos especiales con quienes más quieres.</p>
+          <div class="grid grid-cols-2 gap-6 mt-10">
+            <div class="flex gap-3"><i data-lucide="utensils" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Buena mesa</p><p class="text-xs text-[#827b70] mt-1 leading-5">Platos para disfrutar y compartir.</p></div></div>
+            <div class="flex gap-3"><i data-lucide="heart-handshake" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Trato cercano</p><p class="text-xs text-[#827b70] mt-1 leading-5">Atención cálida y familiar.</p></div></div>
+            <div class="flex gap-3"><i data-lucide="glass-water" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Bebidas especiales</p><p class="text-xs text-[#827b70] mt-1 leading-5">Déjate recomendar algo nuevo.</p></div></div>
+            <div class="flex gap-3"><i data-lucide="users" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Para compartir</p><p class="text-xs text-[#827b70] mt-1 leading-5">Un lugar para reunirse y celebrar.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="favoritos" class="bg-[#e9e1d4] py-24 md:py-28">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div><p class="text-[#a77b42] uppercase tracking-[.3em] text-[10px] font-bold">Un motivo para volver</p><h2 class="serif text-4xl md:text-6xl mt-4">Pequeños grandes<br><em class="text-[#a77b42]">antojos.</em></h2></div>
+          <p class="max-w-sm text-sm leading-7 text-[#71695e]">Nuestros visitantes tienen sus recomendaciones. Empieza por uno de los favoritos que ya se ganó un lugar en la conversación.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="photo-card bg-[#f5f0e7] group">
+            <div class="aspect-[5/4]"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Plato para compartir servido en mesa" loading="lazy"></div>
+            <div class="p-7"><p class="text-[9px] tracking-[.25em] uppercase text-[#a77b42]">Recomendación de visitantes</p><h3 class="serif text-2xl mt-3">Casabe gratinado</h3><p class="text-sm leading-6 text-[#827b70] mt-3">Una de esas recomendaciones que merece estar en tu próxima visita.</p></div>
+          </article>
+          <article class="photo-card bg-[#f5f0e7] group">
+            <div class="aspect-[5/4]"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1513558161293-c079e6a1fdd5?auto=format&fit=crop&w=900&q=85" alt="Bebida refrescante servida en vaso" loading="lazy"></div>
+            <div class="p-7"><p class="text-[9px] tracking-[.25em] uppercase text-[#a77b42]">Déjate sorprender</p><h3 class="serif text-2xl mt-3">Bebidas recomendadas</h3><p class="text-sm leading-6 text-[#827b70] mt-3">Los clientes destacan nuestras bebidas. Pregunta por la recomendación del día.</p></div>
+          </article>
+          <article class="photo-card bg-[#f5f0e7] group">
+            <div class="aspect-[5/4]"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Mesa de restaurante preparada para una comida compartida" loading="lazy"></div>
+            <div class="p-7"><p class="text-[9px] tracking-[.25em] uppercase text-[#a77b42]">El plan perfecto</p><h3 class="serif text-2xl mt-3">Una mesa para todos</h3><p class="text-sm leading-6 text-[#827b70] mt-3">Ven en pareja, con amigos o en familia. Lo importante es disfrutar el momento.</p></div>
+          </article>
+        </div>
+        <p class="text-[11px] text-[#827b70] mt-6">Imágenes ilustrativas. Consulta disponibilidad y menú actualizado directamente con el restaurante.</p>
+      </div>
+    </section>
+
+    <section id="opiniones" class="bg-[#171714] text-white py-24 md:py-28">
+      <div class="max-w-5xl mx-auto px-5 md:px-8 text-center">
+        <p class="text-[#d8b47c] uppercase tracking-[.3em] text-[10px] font-bold">Lo dicen quienes ya nos visitaron</p>
+        <div class="text-[#d8b47c] tracking-[.35em] text-xl mt-7">★★★★★</div>
+        <h2 class="serif text-4xl md:text-6xl mt-5">La mejor recomendación<br><em class="text-[#d8b47c]">viene de nuestros clientes.</em></h2>
+        <p class="text-white/55 text-sm mt-5">4,9 de 5 · Basado en 642 reseñas compartidas en Google</p>
+        <div class="grid md:grid-cols-3 gap-5 mt-14 text-left">
+          <blockquote class="border border-white/15 p-7"><p class="text-[#d8b47c] text-xs tracking-widest">★★★★★</p><p class="serif text-xl leading-7 mt-5">“Te sientes en casa.”</p><p class="text-xs text-white/50 mt-5">— Katerina Arocha · Reseña pública</p></blockquote>
+          <blockquote class="border border-white/15 p-7"><p class="text-[#d8b47c] text-xs tracking-widest">★★★★★</p><p class="serif text-xl leading-7 mt-5">“La atención y el servicio estuvieron excelentes.”</p><p class="text-xs text-white/50 mt-5">— Emely Semko · Reseña pública</p></blockquote>
+          <blockquote class="border border-white/15 p-7"><p class="text-[#d8b47c] text-xs tracking-widest">★★★★★</p><p class="serif text-xl leading-7 mt-5">“Sabor, atención y calor familiar.”</p><p class="text-xs text-white/50 mt-5">— Angélica Calcagni · Reseña pública</p></blockquote>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Casa+Vintage+Restaurant+Mañongo+Naguanagua" target="_blank" rel="noopener" class="inline-flex items-center gap-3 mt-10 border border-[#c69a59] text-[#dfbd8a] hover:bg-[#c69a59] hover:text-[#171714] px-7 py-4 text-xs tracking-[.15em] transition">VER RESEÑAS EN GOOGLE <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="py-24 md:py-28">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-[.9fr_1.1fr] gap-14 items-center">
+        <div>
+          <p class="text-[#a77b42] uppercase tracking-[.3em] text-[10px] font-bold">Te esperamos</p>
+          <h2 class="serif text-4xl md:text-6xl mt-4 leading-tight">Tu próxima<br><em class="text-[#a77b42]">buena historia</em><br>empieza aquí.</h2>
+          <div class="gold-line w-24 my-8"></div>
+          <div class="space-y-6">
+            <div class="flex gap-4"><i data-lucide="map-pin" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Encuéntranos</p><p class="text-sm text-[#827b70] leading-6 mt-1">Calle Callejón Mañongo, número 2, Urbanización Mañongo, Naguanagua, Valencia 2005, Carabobo.</p></div></div>
+            <div class="flex gap-4"><i data-lucide="phone" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Llámanos</p><a class="text-sm text-[#827b70] mt-1 inline-block hover:text-[#a77b42]" href="tel:+584123990705">0412-3990705</a></div></div>
+            <div class="flex gap-4"><i data-lucide="clock-3" class="text-[#a77b42] shrink-0"></i><div><p class="font-semibold text-sm">Horario</p><p class="text-sm text-[#827b70] mt-1">Consulta el horario de hoy antes de visitarnos.</p></div></div>
+          </div>
+          <div class="flex flex-wrap gap-3 mt-9">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Casa+Vintage+Restaurant+Mañongo+Naguanagua" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#171714] text-white hover:bg-[#39372f] px-6 py-4 text-xs tracking-widest transition">CÓMO LLEGAR <i data-lucide="navigation" class="w-4 h-4"></i></a>
+            <a href="https://wa.me/584123990705" class="inline-flex items-center gap-2 border border-[#171714]/25 hover:border-[#a77b42] px-6 py-4 text-xs tracking-widest transition">WHATSAPP <i data-lucide="message-circle" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+        <div class="min-h-[420px] h-full bg-[#e9e1d4] relative overflow-hidden">
+          <iframe title="Mapa de Casa Vintage Restaurant" class="absolute inset-0 w-full h-full min-h-[420px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Casa%20Vintage%20Restaurant%20Mañongo%20Naguanagua%20Carabobo&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#c69a59] py-16 md:py-20">
+      <div class="max-w-5xl mx-auto px-5 text-center">
+        <p class="text-[#171714]/65 uppercase tracking-[.3em] text-[10px] font-bold">La mesa está servida</p>
+        <h2 class="serif text-4xl md:text-6xl mt-4">¿Nos vemos en Casa Vintage?</h2>
+        <p class="text-[#171714]/75 mt-5 max-w-xl mx-auto leading-7">Escríbenos para consultar disponibilidad, conocer el menú o preparar tu próxima visita.</p>
+        <a href="https://wa.me/584123990705?text=Hola%2C%20quiero%20visitar%20Casa%20Vintage.%20%C2%BFMe%20pueden%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="inline-flex items-center gap-3 mt-8 bg-[#171714] text-white hover:bg-[#39372f] px-8 py-4 text-xs tracking-[.18em] font-bold transition">HABLEMOS POR WHATSAPP <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#171714] text-white/60 py-12">
+    <div class="max-w-7xl mx-auto px-5 md:px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-8 pb-9 border-b border-white/15">
+        <div><p class="serif text-2xl text-white">Casa Vintage Restaurant</p><p class="text-xs mt-2">Una mesa que se siente como casa.</p></div>
+        <div class="flex flex-wrap gap-x-7 gap-y-3 text-xs"><a class="hover:text-[#d8b47c]" href="#experiencia">Experiencia</a><a class="hover:text-[#d8b47c]" href="#favoritos">Favoritos</a><a class="hover:text-[#d8b47c]" href="#opiniones">Opiniones</a><a class="hover:text-[#d8b47c]" href="#ubicacion">Ubicación</a></div>
+      </div>
+      <div class="pt-7 flex flex-col sm:flex-row justify-between gap-3 text-[10px] tracking-wide"><p>© <span id="year"></span> Casa Vintage Restaurant. Todos los derechos reservados.</p><p>Naguanagua · Valencia · Carabobo, Venezuela</p></div>
+    </div>
+  </footer>
+  <script>
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('nav-open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.innerHTML = open ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+      lucide.createIcons();
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.remove('nav-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.innerHTML = '<i data-lucide="menu"></i>';
+      lucide.createIcons();
+    }));
+  </script>
+</body>
+</html>
